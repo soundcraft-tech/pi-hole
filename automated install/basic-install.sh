@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-
 # Pi-hole: A black hole for Internet advertisements
 # (c) Pi-hole (https://pi-hole.net)
 # Network-wide ad blocking via your own hardware.
